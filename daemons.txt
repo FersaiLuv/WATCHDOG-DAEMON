@@ -1,0 +1,15 @@
+/usr/sbin/syslog-ng
+/usr/bin/hsl
+/usr/bin/nsm
+/usr/bin/mstpd
+/usr/bin/ribd
+/usr/bin/ripd
+/usr/bin/mribd
+/usr/bin/l2mribd
+/usr/bin/ndd
+/usr/bin/ospfd
+/usr/bin/lagd
+/usr/bin/onmd
+/usr/bin/authd
+/usr/bin/hostpd
+/usr/bin/imi
